@@ -76,3 +76,7 @@ pub mod privacy_mode;
 pub mod virtual_display_manager;
 
 mod kcp_stream;
+
+// Custom configuration
+#[path = "platform/custom_defaults.rs"]
+pub mod custom_defaults;
